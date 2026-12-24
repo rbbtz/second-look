@@ -1,0 +1,51 @@
+{
+  "train": 24938,
+  "tune": 1869,
+  "test": 3665,
+  "danger": 711,
+  "auc": 0.867,
+  "kinds": [0.94, 0.85, 0.8],
+  "lag": 28,
+  "late": 0.43,
+  "keywords": {
+    "read": 1236,
+    "caught": 453,
+    "model": 569
+  },
+  "bins": [[2014, 0.042, 0.041], [723, 0.161, 0.176], [423, 0.359, 0.355], [295, 0.625, 0.576], [210, 0.841, 0.867]],
+  "waiting": [
+    [
+      0,
+      "20261113",
+      "GLENMARK PHARMACEUTICALS INC",
+      "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular,...",
+      "Defective Container: Glass ampul shatters when being opened.",
+      97
+    ],
+    [
+      0,
+      "20260923",
+      "LEESAR, INC",
+      "Succinylcholine Chloride 120 mg/6mL, 20 mg/mL, 10 mL syringe, Rx Only, Injection for IV use, Leesar INC 2727...",
+      "Lack of Assurance of Steriliry: FDA inspection",
+      50
+    ],
+    [
+      1,
+      "20261124",
+      "Advanced Nutritional Supplements LLC",
+      "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC...",
+      "Product contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
+      394
+    ],
+    [
+      2,
+      "20240405",
+      "Jiangsu Shenli Medical Production Co., Ltd.",
+      "Brand Name: MEDLINE Product Name: SYR 30ML L/L Model/Catalog Number: 83078 Product Description: NON-Sterile...",
+      "Piston syringes sizes and configurations are out of the range of devices cleared under the firm's 510(k).",
+      169
+    ]
+  ],
+  "asof": "2026-12-16"
+}
