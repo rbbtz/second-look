@@ -1,0 +1,92 @@
+[
+  {
+    "kind": 0,
+    "why": "CGMP Deviations",
+    "what": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+    "p": 0.018
+  },
+  {
+    "kind": 0,
+    "why": "Temperature Abuse",
+    "what": "Ciprofloxacin 0.3% and Dexamethasone 0.1% Otic Suspension Rx Only, For Use in Ears Only, Manufactured By: Novartis Manufacturing NV, Belgium, Distributed by: Sandoz, Inc., Princeton, NJ,  NDC# 0781-6186-67, Carton NDC# 0781-6186-67",
+    "p": 0.1708
+  },
+  {
+    "kind": 0,
+    "why": "sub potency",
+    "what": "Povi-One, 10% Povidone-Iodine Oral Antiseptic, Packaged by Elevate Oral Care, LLC, 346 Pike Road, Suite 6, West Palm Beach, FL 33411, NDC 57511-0611-1.",
+    "p": 0.1268
+  },
+  {
+    "kind": 1,
+    "why": "Product had a presumptive positive test result for Listeria monocytogenes",
+    "what": "Marketside Tomato Bisque Soup Kit, Tomato Bisque with Cheese Croutons & White Cheddar Cheese, Ready to Heat, Net Wt. 14 OZ (397g), with UPC 1 94346474004. Must Keep Refrigerated.",
+    "p": 0.6287
+  },
+  {
+    "kind": 1,
+    "why": "Frozen Raw Peeled & Deveined tail on, shrimp contains undeclared sulfites",
+    "what": "Frozen Shrimp- packaged in 5lb frozen IQF blocks/4 blocks to a case. Unlabeled generic case packaging reads: \"Raw P&D Tail-On White Shrimp\" 26/30;  Contains: Shrimp (Crustacean) UPC# 1 08432370 0405 5",
+    "p": 0.2829
+  },
+  {
+    "kind": 1,
+    "why": "Undeclared allergen ingredient (Wheat and Sesame)",
+    "what": "Fish Ball, Frozen, 40 pieces per pack, 200g Wt. UPC# 810093891338",
+    "p": 0.2776
+  },
+  {
+    "kind": 1,
+    "why": "Product may be contaminated with Listeria monocytogenes.",
+    "what": "Signature brand Enoki Mushroom; 200g; clear plastic package",
+    "p": 0.9177
+  },
+  {
+    "kind": 1,
+    "why": "Undeclared milk and pecans",
+    "what": "Fannie May & XO Marshmallow Pixie S'mores Collection, 4.47oz",
+    "p": 0.6616
+  },
+  {
+    "kind": 2,
+    "why": "Communication to recommend reviewing the IFU and ensuring that all treatment preparation and handling steps are performed as instructed.",
+    "what": "CombiSet Hemodialysis Blood Tubing Set with Attached Priming Set and Transducer Protectors;  Model Number: 03-2522-1;",
+    "p": 0.0424
+  },
+  {
+    "kind": 2,
+    "why": "Given the increased number of leaks reported by  users, it was determined to be the appropriate course of action to notify users of the potential for the occurrence of Bicarby luer-lock leaks during manipulation of the frangible and tubing when preparing the product for use for treatment. This issue presents the potential of a slip and fall hazard  associated with fluid on the floor.",
+    "what": "Bicarby\" Dialysate;  Model Numbers: RFP-400-G, RFP-401-G, RFP-402-G, RFP-404-G, RFP-407-G, and RFP-456-G;",
+    "p": 0.0655
+  },
+  {
+    "kind": 2,
+    "why": "Test strips and other tests including for near-patient testing, that require a 510(k) were distributed before they could be legally marketed to U.S. customers; devices may cause false or inaccurate diagnostic result by lay person and lead to inappropriate medical intervention.",
+    "what": "Vivoo pH Test",
+    "p": 0.3331
+  },
+  {
+    "kind": 2,
+    "why": "Medline Renewal has determined that certain areas on the device have the potential to trap residual material, which may remain within the device and, in rare cases, become dislodged.",
+    "what": "Medline Renewal LigaSure Maryland Jaw Sealer/Divider NanoCoated, Compatible w/FT10 37 cm FT10 SW Version 4.0.1.15 or lower; Electrosurgical, Cutting & Coagulation Accessories, Laparoscopic & Endoscopic, Reprocessed",
+    "p": 0.0588
+  },
+  {
+    "kind": 2,
+    "why": "There is a potential for thermal damage in CADD-Solis and CADD- Solis VIP infusion pumps.",
+    "what": "CADD Solis VIP Ambulatory Infusion Pump Models:    1) PUMP KIT, CADD-SOLIS VIP, MDL 2120, NA ENGLISH, MANUAL  MODE, 1/EA, Model Number: 21-2127-0105-01;     2) PUMP KIT, CADD-SOLIS VIP, MDL 2120, NA ENGLISH, PHARMGUARD  ENABLED, 1/EA, Model Number: 21-2120-0105-01;     3) PUMP KIT, CADD-SOLIS VIP, MDL  2120, NA ENGLISH     1/EA, Model Number: 21-2120-0103-01;     4) PUMP, CADD-SOLIS VIP, MDL  2120, ENGLISH 1/EA, Model Number: 21-2120-0102-51;     5) PUMP KIT, CADD-SOLIS VIP, MDL 2120, NA ENGLISH, PHARMGUARD  ENABLED    1/EA, Model Number: 21-2120-0104-01;     6) PUMP KIT, CADD-SOLIS VIP, MDL  2120, CE GLOBAL ENGLISH     1/EA, Model Number: 21-2120-0103-51;    7) PUMP KIT, CADD-SOLIS VIP, MDL 2120, NA ENGLISH, MANUAL MODE     1/EA, Model Number: 21-2127-0104-01;   8) PUMP KIT, CADD-SOLIS VIP, MDL 2120, TRIAL/LOANER, NA ENGLISH, PHARMGUARD, 1/EA, Model Number: 21-2120-0105-00;    9) PUMP, CADD-SOLIS VIP, MDL 2120, TRIAL/LOANER CE GLOBAL  ENGLISH    1/EA, Model Number: 21-2120-0103-78;     10) PUMP, CADD-SOLIS VIP, MDL 2120, ENGLISH, TRIAL/LOANER  1/EA, Model Number: 21-2120-0102-78;     11) PUMP, CADD-SOLIS VIP, MDL 2120, NFHU, NA ENGLISH,  PHARMGUARD ENABLED    1/EA, Model Number: 21-2120-0104-231;     12) PUMP, CADD-SOLIS VIP, MDL  2120, ENGLISH, NFHU  1/EA, Model Number: 21-2120-0102-249;     13) PUMP, CADD-SOLIS VIP, MDL 2120, NFHU CE GLOBAL ENGLISH  1/EA, Model Number: 21-2120-0103-249;    14) PUMP KIT, CADD-SOLIS VIP, MDL 2120, NA ENGLISH, FACTORY LIBRARY      1/EA, Model Number: 21-2125-0104-01;    15) PUMP, CADD-SOLIS VIP, MDL  2120, ENGLISH, NFHU  1/EA, Model Number: 21-2120-0102-249.",
+    "p": 0.3113
+  },
+  {
+    "kind": 2,
+    "why": "Candida Immunodiffusion Antigen may have reduced sensitivity which could result in false negative results.",
+    "what": "Candida ID Antigen, REAG, AG, REF C50110, Vol 1 mL    REF ID1001, Immy Fungal Antigens, Positive Controls, & Immunodiffusion (ID) plates for use in the ID test, RX only, IVD, CE",
+    "p": 0.0719
+  },
+  {
+    "kind": 2,
+    "why": "Potential for false resistant results for Colistin (cs02n) with multi-drug-resistant Pseudomonas aeruginosa and Acinetobacter baumannii complex used in specific cards",
+    "what": "VITEKÂ¿ 2 Gram-negative AST Test Kits (Cards) containing Colistin formulation cs02n.    VITEKÂ¿ 2 is an automated system consisting of instruments, software and reagent cards designed for the identification and antimicrobial susceptibility testing of bacteria and yeast.    Export only",
+    "p": 0.062
+  }
+]
