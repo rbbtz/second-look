@@ -8,6 +8,8 @@
 
 ![A headline that says 107 dangerous recalls slip by, above rows of small two-color capsules](public/screenshot.png)
 
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
+
 ## The problem
 
 Hospitals, pharmacies and grocers hear about a recall from the company first. The FDA rates how dangerous it is later. In 2025 and 2026, half of the most dangerous recalls waited 28 days or more for that rating. Someone has to decide what to pull from the shelf before then.

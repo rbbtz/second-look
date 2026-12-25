@@ -10,7 +10,7 @@ const pct = (v: number) => `${Math.round(v * 100)}%`;
 /** Never says 0% or 100%, because the model is never certain. */
 const odds = (v: number) => (v < 0.01 ? "under 1%" : v > 0.99 ? "over 99%" : pct(v));
 const SAFE = "#ffffff";
-const DANGER = "#5b0f2e";
+const DANGER = "#253122";
 type Waiting = [Kind, string, string, string, string, number];
 
 function App() {

@@ -13,9 +13,9 @@
   size-adjust: 92%;
 }
 :root {
-  --mint: #8fe0c0;
-  --deep: #5b0f2e;
-  --pink: #ff8fb0;
+  --mint: #f5ecc2;
+  --deep: #253122;
+  --pink: #f48067;
   --pad: clamp(20px, 4vw, 64px);
 }
 * {
@@ -189,7 +189,7 @@ button[aria-pressed="true"] {
   background: var(--pink);
 }
 .field.aside {
-  background: #5fb897;
+  background: #ddd09a;
 }
 .field h2 {
   font-size: clamp(28px, 3vw, 46px);
